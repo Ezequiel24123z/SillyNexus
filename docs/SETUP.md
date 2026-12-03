@@ -25,7 +25,7 @@ Treat the key like a password. Anyone with it can spend your credit.
 
 ### Windows (recommended)
 
-1. Download the latest **SillyNexus ZIP** from the [Releases page](https://github.com/Ezequiel24123z/SillyNexus/releases).
+1. Download the latest **SillyNexus ZIP** from the [Releases page](https://github.com/abisswrath/SillyNexus/releases).
 2. Unzip it into a folder you will keep, such as `Documents\SillyNexus`. Avoid running it from inside the ZIP or from the Downloads preview.
 3. Double-click **`Start SillyNexus.bat`**.
    - If Windows shows **"Windows protected your PC"**, click **More info → Run anyway**. Windows shows that for every downloaded script.

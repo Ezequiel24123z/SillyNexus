@@ -16,7 +16,7 @@ The interface is in English.
 
 ## Quick start (Windows)
 
-1. Download the latest **SillyNexus ZIP** from the [Releases page](https://github.com/Ezequiel24123z/SillyNexus/releases) and unzip it into a folder of your own, such as `Documents\SillyNexus`.
+1. Download the latest **SillyNexus ZIP** from the [Releases page](https://github.com/abisswrath/SillyNexus/releases) and unzip it into a folder of your own, such as `Documents\SillyNexus`.
 2. Double-click **`Start SillyNexus.bat`**.
    - The first run installs Node.js (if missing) and the app's components. It takes a few minutes.
    - It asks for your NanoGPT API key. Paste it, or press Enter to skip it and add one later in **Settings**.
